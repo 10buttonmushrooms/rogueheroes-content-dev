@@ -4,10 +4,10 @@
     "versionCode": 513587,
     "versionName": "build 513587"
   },
-  "contentVersion": 11155,
+  "contentVersion": 11157,
   "manifest": {
-    "asset": "AssetPathsManifest-11155",
-    "md5": "6684b45275b485c11fe72c1831061f5f",
+    "asset": "AssetPathsManifest-11157",
+    "md5": "d136ea2a8cdaecff4056c8958e7f335f",
     "size": 1969882
   },
   "packs": {
@@ -28,8 +28,11 @@
     },
     "pack-0006.bin": {
       "size": 34703228
+    },
+    "pack-0007.bin": {
+      "size": 3563940
     }
   },
-  "published": "2026-12-23T15:53:05+00:00",
+  "published": "2026-12-23T16:47:15+00:00",
   "schema": 1
 }
