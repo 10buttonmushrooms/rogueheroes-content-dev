@@ -1,0 +1,27 @@
+{
+  "contentVersion": 11150,
+  "manifest": {
+    "asset": "AssetPathsManifest-11150",
+    "md5": "781d6884b95469711a7fa64efdb9116b",
+    "size": 1965927
+  },
+  "packs": {
+    "pack-0001.bin": {
+      "size": 209250125
+    },
+    "pack-0002.bin": {
+      "size": 209651078
+    },
+    "pack-0003.bin": {
+      "size": 209566641
+    },
+    "pack-0004.bin": {
+      "size": 209444204
+    },
+    "pack-0005.bin": {
+      "size": 28080185
+    }
+  },
+  "published": "2026-12-23T02:43:09+00:00",
+  "schema": 1
+}
