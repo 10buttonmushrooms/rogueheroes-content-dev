@@ -1,13 +1,13 @@
 {
   "app": {
-    "minVersionCode": 515673,
-    "versionCode": 515673,
-    "versionName": "build 515673"
+    "minVersionCode": 516624,
+    "versionCode": 516624,
+    "versionName": "build 516624"
   },
-  "contentVersion": 11160,
+  "contentVersion": 11162,
   "manifest": {
-    "asset": "AssetPathsManifest-11160",
-    "md5": "fcc7a81bd7f1fabb477b80c1f653ea31",
+    "asset": "AssetPathsManifest-11162",
+    "md5": "52152a3ef622df612783433a5d749482",
     "size": 1969882
   },
   "packs": {
@@ -31,8 +31,11 @@
     },
     "pack-0008.bin": {
       "size": 21019985
+    },
+    "pack-0009.bin": {
+      "size": 3713843
     }
   },
-  "published": "2026-12-25T03:03:16+00:00",
+  "published": "2026-12-25T18:58:14+00:00",
   "schema": 1
 }
