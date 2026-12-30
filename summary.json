@@ -1,8 +1,8 @@
 {
   "app": {
-    "minVersionCode": 522796,
-    "versionCode": 522796,
-    "versionName": "build 522796"
+    "minVersionCode": 522797,
+    "versionCode": 522797,
+    "versionName": "build 522797"
   },
   "contentVersion": 11172,
   "manifest": {
@@ -33,6 +33,6 @@
       "size": 108963470
     }
   },
-  "published": "2026-12-30T02:05:56+00:00",
+  "published": "2026-12-30T02:47:56+00:00",
   "schema": 1
 }
