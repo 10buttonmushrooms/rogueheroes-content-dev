@@ -4,11 +4,11 @@
     "versionCode": 522797,
     "versionName": "build 522797"
   },
-  "contentVersion": 11172,
+  "contentVersion": 11174,
   "manifest": {
-    "asset": "AssetPathsManifest-11172",
-    "md5": "dca36adebc56a28061bba4495bbb5c15",
-    "size": 1977119
+    "asset": "AssetPathsManifest-11174",
+    "md5": "88aab664dccdc1313cf7897ebfd3410b",
+    "size": 1977120
   },
   "packs": {
     "pack-0001.bin": {
@@ -31,8 +31,11 @@
     },
     "pack-0010.bin": {
       "size": 108963470
+    },
+    "pack-0011.bin": {
+      "size": 10013
     }
   },
-  "published": "2026-12-30T02:47:56+00:00",
+  "published": "2026-12-30T03:35:29+00:00",
   "schema": 1
 }
